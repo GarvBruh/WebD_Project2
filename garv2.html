@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tasty Bites Restaurant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff7e6;
+            margin: 0;
+        }
+        header {
+            background-color: #c0392b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        main {
+            padding: 15px;
+        }
+        section {
+            background-color: white;
+            border: 1px solid #f1c2a0;
+            margin-bottom: 15px;
+            padding: 10px 15px;
+        }
+        h2 {
+            margin-top: 0;
+            color: #c0392b;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        label {
+            display: block;
+            margin-top: 5px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 3px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            width: auto;
+            margin-top: 10px;
+            background-color: #c0392b;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tasty Bites Restaurant</h1>
+        <p>Simple family restaurant with tasty food</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Our Menu</h2>
+            <h3>Starters</h3>
+            <ul>
+                <li>Veg Manchurian - ₹120</li>
+                <li>Paneer Tikka - ₹150</li>
+                <li>Tomato Soup - ₹80</li>
+            </ul>
+
+            <h3>Main Course</h3>
+            <ul>
+                <li>Dal Makhani with Naan - ₹220</li>
+                <li>Veg Biryani - ₹200</li>
+                <li>Paneer Butter Masala with Roti - ₹230</li>
+            </ul>
+
+            <h3>Drinks & Dessert</h3>
+            <ul>
+                <li>Cold Coffee - ₹90</li>
+                <li>Lemon Soda - ₹60</li>
+                <li>Gulab Jamun (2 pcs) - ₹70</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Online Reservation</h2>
+            <p>Fill this simple form to reserve your table.</p>
+            <form>
+                <label>Name:</label>
+                <input type="text">
+
+                <label>Phone Number:</label>
+                <input type="text">
+
+                <label>Date:</label>
+                <input type="date">
+
+                <label>Time:</label>
+                <input type="time">
+
+                <label>Number of People:</label>
+                <select>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>3-4</option>
+                    <option>5-6</option>
+                    <option>7+</option>
+                </select>
+
+                <label>Special Request:</label>
+                <textarea rows="3"></textarea>
+
+                <input type="submit" value="Book Table">
+            </form>
+                </section>
+
+        <section>
+            <h2>Customer Reviews</h2>
+            <p><b>Rahul:</b> “Nice food and quick service. Good place for friends.”</p>
+            <p><b>Simran:</b> “Loved the paneer dishes. Price is also okay for students.”</p>
+            <p><b>Amit:</b> “Small but clean restaurant. Staff is friendly.”</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
